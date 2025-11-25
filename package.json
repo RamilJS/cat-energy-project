@@ -2,6 +2,7 @@
   "name": "cat-energy-2",
   "version": "2.0.7",
   "private": true,
+  "homepage": "https://ramiljs.github.io/cat-energy-project/",
   "description": "Личный проект «Кэт энерджи» от HTML Academy",
   "type": "module",
   "engines": {
@@ -27,7 +28,9 @@
     "lint:scripts": "eslint . --ignore-path .gitignore --ignore-pattern vendor/",
     "optimize": "npm-run-all -p optimize:**",
     "optimize:raster": "gulp optimizeRaster",
-    "optimize:vector": "gulp optimizeVector"
+    "optimize:vector": "gulp optimizeVector",
+    "deploy": "gh-pages -d build",
+    "predeploy": "npm run build"
   },
   "devDependencies": {
     "@htmlacademy/editorconfig-cli": "3.0.0",
@@ -55,5 +58,8 @@
     "stylelint": "16.3.1",
     "stylelint-config-htmlacademy": "4.2.0",
     "w3c-html-validator": "1.7.0"
+  },
+  "dependencies": {
+    "gh-pages": "^6.3.0"
   }
 }
